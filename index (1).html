@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Perangkat Pembelajaran: Menjaga Lisan</title>
+<style>
+:root{--bg:#faf7ee;--fg:#1d2b24;--mut:#5b6b62;--card:#fff;--line:#e2dcc8;--ac:#1f6b4a;--ac2:#f3c935;--acs:#e3f1e8;--bad:#b3382c;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14201a;--fg:#eef3ea;--mut:#a3b3a8;--card:#1c2b23;--line:#2f4237;--ac:#5fc08f;--acs:#22392d;--bad:#f08a7e}}
+:root[data-theme="dark"]{--bg:#14201a;--fg:#eef3ea;--mut:#a3b3a8;--card:#1c2b23;--line:#2f4237;--ac:#5fc08f;--acs:#22392d;--bad:#f08a7e}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:10}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--card);border-bottom:1px solid var(--line);display:flex;gap:4px;overflow-x:auto;padding:8px 12px}
+header a{white-space:nowrap;text-decoration:none;color:var(--fg);padding:6px 12px;border-radius:99px;font-size:14px;font-weight:600}
+header a:hover{background:var(--acs)}
+main{max-width:860px;margin:0 auto;padding:0 18px 48px}
+section{padding-top:40px}
+h1{font-size:clamp(28px,6vw,42px);line-height:1.2;margin:.3em 0}
+h2{font-size:26px;margin:0 0 6px;color:var(--ac)}
+h3{font-size:18px;margin:22px 0 8px}
+p{margin:.5em 0}.mut{color:var(--mut)}
+.tag{display:inline-block;background:var(--acs);color:var(--ac);font-weight:700;font-size:13px;padding:4px 12px;border-radius:99px}
+.hero{padding:36px 0 8px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:20px 0}
+.stat,.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.stat b{display:block;font-size:28px;color:var(--ac);line-height:1.1}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--fg);padding:8px 14px;border-radius:99px;font:inherit;font-weight:600;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ac);color:var(--bg);border-color:var(--ac)}
+.panel{background:var(--acs);border-left:5px solid var(--ac2);border-radius:12px;padding:14px 16px}
+.panel .ar{font-size:13px;color:var(--mut)}
+.tp b{color:var(--ac)}
+.tl{list-style:none;padding:0;margin:10px 0;border-left:3px solid var(--ac2)}
+.tl li{padding:2px 0 12px 16px;position:relative}
+.tl li::before{content:"";position:absolute;left:-8px;top:8px;width:13px;height:13px;border-radius:50%;background:var(--ac)}
+.tl small{color:var(--mut);font-weight:600}
+.wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;min-width:520px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--acs)}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0}
+summary{cursor:pointer;font-weight:600}
+.q{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin:10px 0}
+.q label{display:block;padding:6px 10px;margin:4px 0;border:1px solid var(--line);border-radius:8px;cursor:pointer}
+.q label.ok{background:var(--acs);border-color:var(--ac)}
+.q label.no{border-color:var(--bad);color:var(--bad)}
+button.go{background:var(--ac);color:var(--bg);border:0;border-radius:10px;padding:10px 20px;font:inherit;font-weight:700;cursor:pointer}
+#hasil{font-weight:700;margin-left:10px}
+.links a{display:block;color:var(--ac);font-weight:600;margin:4px 0;word-break:break-all}
+footer{text-align:center;color:var(--mut);font-size:14px;border-top:1px solid var(--line);padding:20px 18px}
+@media(max-width:560px){.stats{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<header><a href="#beranda">Beranda</a><a href="#materi">Materi</a><a href="#tujuan">Tujuan</a><a href="#modul">Modul ajar</a><a href="#lkpd">LKPD</a><a href="#asesmen">Asesmen</a><a href="#produk">Produk</a></header>
+<main>
+<section id="beranda" class="hero">
+<span class="tag">PAI dan Budi Pekerti · SMP/MTs Kelas VIII · 2 × 40 menit · Project-Based Learning</span>
+<h1>Menjaga Lisan sebagai Bentuk Akhlak Mulia</h1>
+<p>Perangkat pembelajaran PAI berbasis teknologi informasi tentang adab berbicara dan bermedia sosial: materi, tujuan, modul ajar, LKPD, dan asesmen dalam satu halaman.</p>
+<p class="mut">Disusun oleh Laila Saroh (NIM 24010017), PAI semester 5 B, mata kuliah Desain Pembelajaran PAI Berbasis IT.</p>
+<div class="stats"><div class="stat"><b>80</b>menit</div><div class="stat"><b>4</b>tujuan (ABCD)</div><div class="stat"><b>5</b>adab lisan</div><div class="stat"><b>5</b>kasus LKPD</div></div>
+</section>
+
+<section id="materi">
+<h2>Lima adab menjaga lisan</h2>
+<p class="mut">Lisan juga mencakup pesan, komentar, dan unggahan di media sosial. Ketuk adab untuk melihat dalil dan contohnya.</p>
+<div class="chips" id="chips"></div>
+<div class="panel" id="adab"></div>
+<h3>Perilaku lisan tercela</h3>
+<div class="grid">
+<div class="card"><b>Ghibah</b><p>Membicarakan kekurangan orang yang tidak hadir, walau benar. Dalil: QS. Al-Hujurat [49]: 12.</p></div>
+<div class="card"><b>Namimah (adu domba)</b><p>Memindahkan ucapan untuk merusak hubungan dua pihak. Dalil: HR. Muslim.</p></div>
+<div class="card"><b>Dusta</b><p>Menyampaikan sesuatu yang tidak sesuai kenyataan. Dalil: HR. Bukhari dan Muslim.</p></div>
+<div class="card"><b>Mencela</b><p>Mengejek, mengolok-olok, memberi julukan buruk. Dalil: QS. Al-Hujurat [49]: 11.</p></div>
+</div>
+<h3>Tabayyun di media sosial</h3>
+<p>(a) Periksa siapa penyebar kabar, (b) cari sumber lain yang tepercaya, (c) tanyakan kepada guru atau orang tua bila ragu, (d) jangan bagikan jika kebenarannya belum jelas. Sebelum mengirim, tanyakan: <b>benar? baik? bermanfaat?</b></p>
+</section>
+
+<section id="tujuan">
+<h2>Identitas dan tujuan pembelajaran</h2>
+<p><b>Capaian:</b> peserta didik memahami dan menerapkan akhlak mulia dalam berbicara: berkata baik dan jujur serta menjauhi ghibah, namimah, dusta, dan mencela, langsung maupun di media sosial.</p>
+<div class="grid tp">
+<div class="card"><b>TP 1 · Kuis Google Form</b><p>Menjelaskan pengertian dan keutamaan menjaga lisan beserta dalilnya setelah menyimak video dan infografis; minimal 75% soal benar.</p></div>
+<div class="card"><b>TP 2 · Padlet</b><p>Mengidentifikasi ghibah, namimah, dusta, dan mencela lewat studi kasus; minimal 4 dari 5 kasus tepat disertai alasan.</p></div>
+<div class="card"><b>TP 3 · Canva</b><p>Menyusun infografis lima adab beserta contoh secara berkelompok (3–4 orang); skor rubrik minimal 75.</p></div>
+<div class="card"><b>TP 4 · Simulasi chat</b><p>Mempraktikkan tutur kata dan tulisan santun serta bertabayyun; minimal 4 dari 5 respons sesuai indikator.</p></div>
+</div>
+<h3>Analisis peserta didik</h3>
+<ul><li>Usia 13–14 tahun, akrab dengan media sosial, suka pembelajaran visual dan kolaboratif.</li><li>Sudah mengenal akhlak terpuji dan tercela, tetapi belum memahami dalil dan batasannya di ruang digital.</li><li>Kendala: perangkat, kuota, sinyal, godaan membuka aplikasi lain, dan anggapan bahwa komentar kasar itu biasa. Antisipasi: berbagi perangkat, materi diunduh lebih dahulu, kertas karton sebagai cadangan.</li></ul>
+</section>
+
+<section id="modul">
+<h2>Modul ajar: 80 menit</h2>
+<ol class="tl">
+<li><small>10 mnt · Pendahuluan</small><br><b>Salam, doa, presensi, pemantik.</b> Guru menayangkan tangkapan layar chat berisi ejekan: “Apa dampak ucapan ini bagi yang membacanya?”</li>
+<li><small>10 mnt · Mengamati</small><br><b>Video YouTube dan infografis contoh.</b></li>
+<li><small>15 mnt · Menanya dan menganalisis</small><br><b>Lima kasus di Padlet.</b> Kelompok menulis jenis perilaku, dalil, dan ucapan pengganti.</li>
+<li><small>20 mnt · Berkarya</small><br><b>Infografis kelompok di Canva</b> sesuai rubrik.</li>
+<li><small>10 mnt · Mempresentasikan</small><br><b>Dua sampai tiga kelompok tampil;</b> kelompok lain menanggapi dengan santun.</li>
+<li><small>5 mnt · Simulasi</small><br><b>Tiga situasi pesan atau komentar</b> ditanggapi dengan santun dan bertabayyun; guru mengobservasi.</li>
+<li><small>10 mnt · Penutup</small><br><b>Kuis Google Form, simpulan, refleksi</b> “Satu kebiasaan lisan apa yang akan saya perbaiki?”, komitmen satu minggu berkata baik, doa dan salam.</li>
+</ol>
+<h3>Bila ada kendala teknologi</h3>
+<ul><li>Sinyal tidak stabil: soal kuis dan LKPD dicetak, materi dibagikan lebih dahulu.</li><li>Perangkat terbatas: kerja kelompok berbagi perangkat.</li><li>Aplikasi tidak tersedia: infografis dibuat di kertas karton dan dinilai dengan rubrik yang sama.</li></ul>
+<p class="mut">Teknologi hanya sarana (Condition): yang dinilai adalah ketepatan isi dan perilaku, bukan kemahiran memakai aplikasi.</p>
+</section>
+
+<section id="lkpd">
+<h2>LKPD: analisis kasus</h2>
+<p>Untuk tiap kasus, tulis jenis perilaku atau adab yang dilanggar, dalilnya, dan ucapan pengganti. Ketuk kasus untuk melihat kunci.</p>
+<div id="kasus"></div>
+<p class="mut">Pedoman: tiap kasus bernilai 3 (jenis perilaku 1, dalil 1, ucapan pengganti 1).</p>
+</section>
+
+<section id="asesmen">
+<h2>Asesmen</h2>
+<p>Pengetahuan lewat kuis, keterampilan lewat rubrik produk, sikap lewat observasi simulasi.</p>
+<h3>Latihan kuis (10 soal pilihan ganda)</h3>
+<div id="kuis"></div>
+<p><button class="go" id="cek">Periksa jawaban</button><span id="hasil"></span></p>
+<h3>Rubrik infografis (skor 1–4, maksimum 16)</h3>
+<div class="wrap"><table>
+<tr><th>Aspek</th><th>Skor 4</th><th>Skor 3</th><th>Skor 2</th><th>Skor 1</th></tr>
+<tr><td>Ketepatan isi dan dalil</td><td>Lima adab dan dalil benar</td><td>Empat benar</td><td>Tiga benar</td><td>Banyak kekeliruan</td></tr>
+<tr><td>Contoh penerapan</td><td>Tiap adab ada contoh</td><td>Empat adab</td><td>Sebagian</td><td>Tanpa contoh</td></tr>
+<tr><td>Desain dan keterbacaan</td><td>Rapi, menarik</td><td>Rapi, sedikit kurang terbaca</td><td>Cukup rapi</td><td>Berantakan</td></tr>
+<tr><td>Kerja sama kelompok</td><td>Semua aktif</td><td>Sebagian besar</td><td>Sebagian</td><td>Satu anggota mendominasi</td></tr>
+</table></div>
+<p>Nilai = skor ÷ 16 × 100; tujuan 3 tercapai jika nilai minimal 75 (skor minimal 12).</p>
+<h3>Nilai akhir</h3>
+<div class="wrap"><table>
+<tr><th>Komponen</th><th>Bobot</th><th>Sumber</th></tr>
+<tr><td>Pengetahuan (K)</td><td>40%</td><td>Kuis Google Form: (PG + uraian) ÷ 20 × 100</td></tr>
+<tr><td>Keterampilan (P)</td><td>30%</td><td>Rubrik infografis: skor ÷ 16 × 100</td></tr>
+<tr><td>Sikap (O)</td><td>30%</td><td>Observasi simulasi: respons sesuai ÷ 5 × 100</td></tr>
+</table></div>
+<p><b>NA = 0,4 K + 0,3 P + 0,3 O.</b> Contoh: K = 75, P = 81,25, O = 80 → NA = 78,4 (tuntas). Tuntas jika NA minimal 75; tujuan tercapai bila minimal 75% peserta didik tuntas. NA di bawah 75 mengikuti remedial, NA minimal 90 mendapat pengayaan.</p>
+<h3>Lembar observasi simulasi</h3>
+<p>Satu respons dihitung sesuai bila ketiga indikator terpenuhi: (1) tutur kata dan tulisan santun tanpa ejekan, (2) memastikan kebenaran informasi sebelum menanggapi atau membagikan, (3) perbedaan pendapat disampaikan dengan sopan.</p>
+</section>
+
+<section id="produk">
+<h2>Produk digital</h2>
+<div class="card links">
+<b>Rekapitulasi nilai peserta didik (Google Sheets)</b>
+<a href="https://docs.google.com/spreadsheets/d/1vqeV8S8oKKRTXdpBSjt_ex-3kVwB21-G/edit?usp=drivesdk&amp;ouid=100678432090794497724&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener">https://docs.google.com/spreadsheets/d/1vqeV8S8oKKRTXdpBSjt_ex-3kVwB21-G/edit</a>
+<b>Kuis interaktif “Menjaga Lisan” (Google Form)</b>
+<a href="https://docs.google.com/forms/d/1HJPTue4WePOt1keKmy2ptfif14Xy-Ng2U7xK9DLERyc/edit" target="_blank" rel="noopener">https://docs.google.com/forms/d/1HJPTue4WePOt1keKmy2ptfif14Xy-Ng2U7xK9DLERyc/edit</a>
+</div>
+<p class="mut">Pendukung lain: YouTube (video), Padlet (diskusi kasus), Canva (infografis kelompok), serta Google Classroom atau grup WhatsApp (distribusi materi dan pengumpulan tugas).</p>
+</section>
+</main>
+<footer>“Lisanku, cerminan akhlakku.” · Laila Saroh · 24010017 · PAI 5 B</footer>
+<script>
+var A=[
+["Berkata baik atau diam","HR. Bukhari dan Muslim","“Barang siapa beriman kepada Allah dan hari akhir, hendaklah ia berkata baik atau diam.”","Menahan diri untuk tidak membalas pesan yang bernada emosi."],
+["Berkata jujur dan benar","QS. Al-Ahzab [33]: 70","“Wahai orang-orang yang beriman, bertakwalah kepada Allah dan ucapkanlah perkataan yang benar (qaulan sadida).”","Tidak berbohong ketika ditanya guru atau orang tua."],
+["Jauhi ghibah, adu domba, celaan","QS. Al-Hujurat [49]: 11–12","Larangan menggunjing dan memanggil dengan gelar yang buruk.","Tidak membicarakan kekurangan teman di grup chat."],
+["Tabayyun","QS. Al-Hujurat [49]: 6","Jika datang berita dari orang fasik, telitilah kebenarannya agar tidak mencelakakan suatu kaum karena kebodohan.","Memeriksa kebenaran kabar sebelum membagikannya."],
+["Komentar santun","QS. Qaf [50]: 18","Tidak ada satu ucapan pun melainkan ada malaikat pengawas yang selalu hadir. Tulisan di media sosial juga dipertanggungjawabkan.","Menulis komentar yang membangun, bukan ejekan."]];
+var chips=document.getElementById("chips"),panel=document.getElementById("adab");
+function pick(i){[].forEach.call(chips.children,function(c,j){c.setAttribute("aria-pressed",i===j)});var a=A[i];panel.innerHTML="<b>"+(i+1)+". "+a[0]+"</b><p>"+a[2]+"</p><p class=\"ar\">Dasar: "+a[1]+"</p><p><b>Contoh:</b> "+a[3]+"</p>"}
+A.forEach(function(a,i){var b=document.createElement("button");b.className="chip";b.textContent=(i+1)+". "+a[0];b.onclick=function(){pick(i)};chips.appendChild(b)});pick(0);
+var K=[
+["Kasus 1: beberapa teman di grup chat kelas membicarakan kekurangan teman yang tidak ada di grup.","Ghibah · QS. Al-Hujurat [49]: 12","“Teman kita sedang tidak ada di sini, sebaiknya jangan kita bicarakan.”"],
+["Kasus 2: seorang siswa meneruskan ucapan temannya kepada teman lain dengan tambahan agar keduanya bermusuhan.","Namimah · HR. Muslim","“Aku tidak mau meneruskan perkataan itu; lebih baik kalian bicara langsung.”"],
+["Kasus 3: seorang siswa berbohong kepada guru tentang alasan tidak mengerjakan tugas.","Dusta · HR. Bukhari dan Muslim","“Maaf, Bu, saya belum mengerjakan karena kurang pandai membagi waktu.”"],
+["Kasus 4: di kolom komentar, seorang siswa mengejek fisik temannya dan mengirim stiker yang merendahkan.","Mencela dan merendahkan · QS. Al-Hujurat [49]: 11","“Aku minta maaf, komentarku tadi tidak pantas dan akan kuhapus.”"],
+["Kasus 5: seorang siswa membagikan kabar di grup tanpa memeriksa penyebar dan sumbernya.","Tidak bertabayyun · QS. Al-Hujurat [49]: 6","“Aku periksa dulu sumbernya sebelum membagikan kabar ini.”"]];
+document.getElementById("kasus").innerHTML=K.map(function(k){return "<details><summary>"+k[0]+"</summary><p><b>Jenis dan dalil:</b> "+k[1]+"</p><p><b>Ucapan pengganti:</b> "+k[2]+"</p></details>"}).join("");
+var Q=[
+["Yang dimaksud menjaga lisan adalah ...",["banyak berbicara supaya disukai teman","mengendalikan ucapan agar baik, jujur, berguna, dan tidak melukai orang lain","menjauhi seluruh percakapan","hanya berbicara dengan teman akrab"],1],
+["Pesan QS. Qaf [50]: 18 adalah ...",["yang dicatat hanya ucapan lisan","hanya ucapan penting yang dicatat","semua ucapan tercatat, termasuk tulisan di media sosial","ucapan di grup chat bebas pertanggungjawaban"],2],
+["Menceritakan kekurangan teman di grup chat padahal ia tidak ada di grup disebut ...",["tabayyun","qaulan sadida","ghibah","nasihat"],2],
+["Hal pertama dalam tabayyun saat menerima kabar di media sosial adalah ...",["langsung membagikannya","mengecek siapa penyebar kabar itu","menambahkan komentar menarik","menunggu banyak yang membagikan"],1],
+["Sebelum mengirim pesan, pertanyaan yang tepat untuk diri sendiri adalah ...",["apakah isinya benar, baik, dan bermanfaat","apakah isinya lucu dan banyak disukai","apakah sesuai pendapat teman-teman","apakah isinya panjang dan lengkap"],0],
+["Berdalih tidak benar kepada guru karena belum mengerjakan tugas adalah contoh ...",["ghibah","namimah","dusta","tabayyun"],2],
+["Meneruskan ucapan teman sambil menambah-nambahi agar mereka bermusuhan disebut ...",["namimah","tabayyun","ghibah","qaulan sadida"],0],
+["Qaulan sadida adalah ucapan yang ...",["ringkas","benar, lurus, dan tepat sasaran","paling panjang","digemari banyak orang"],1],
+["Larangan memberi julukan yang buruk terdapat dalam ...",["QS. Al-Hujurat [49]: 6","QS. Qaf [50]: 18","QS. Al-Hujurat [49]: 11","QS. Al-Ahzab [33]: 70"],2],
+["Bila tidak sanggup berkata baik, langkah yang lebih selamat ialah ...",["berbicara pelan","menyampaikannya lewat tulisan","mengobrolkannya di grup chat","diam"],3]];
+var kz=document.getElementById("kuis");
+kz.innerHTML=Q.map(function(q,i){return "<div class=\"q\"><b>"+(i+1)+". "+q[0]+"</b>"+q[1].map(function(o,j){return "<label><input type=\"radio\" name=\"q"+i+"\" value=\""+j+"\"> "+"ABCD"[j]+". "+o+"</label>"}).join("")+"</div>"}).join("");
+document.getElementById("cek").onclick=function(){var s=0;Q.forEach(function(q,i){var ls=kz.children[i].querySelectorAll("label"),c=kz.querySelector("input[name=q"+i+"]:checked");[].forEach.call(ls,function(l,j){l.className=j===q[2]?"ok":(c&&+c.value===j?"no":"")});if(c&&+c.value===q[2])s++});document.getElementById("hasil").textContent="Skor: "+s+" dari 10 ("+(s*10)+"%)"+(s>=8?" · mencapai target 75%":" · coba ulas lagi materinya")};
+</script>
+</body>
+</html>
